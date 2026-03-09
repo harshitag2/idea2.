@@ -1,0 +1,41 @@
+=== Aggregated Traffic ===
+  /api/v1/admin/users                            hits=   12  last_seen_days_ago=0
+  /api/v2/accounts/balance                       hits=  679  last_seen_days_ago=0
+  /api/v2/accounts/transactions                  hits=  510  last_seen_days_ago=0
+  /api/v2/cards/status                           hits=  160  last_seen_days_ago=0
+  /api/v2/loans/status                           hits=   50  last_seen_days_ago=0
+  /api/v2/payments/transfer                      hits=  211  last_seen_days_ago=0
+  /api/v2/payments/verify                        hits=  189  last_seen_days_ago=0
+  /internal/debug/dump                           hits=   15  last_seen_days_ago=0
+  /internal/metrics/raw                          hits=  174  last_seen_days_ago=0
+
+=== Documented Paths (12) ===
+  /api/v2/accounts/balance                       has_traffic=True
+  /api/v2/accounts/transactions                  has_traffic=True
+  /api/v2/payments/transfer                      has_traffic=True
+  /api/v2/payments/verify                        has_traffic=True
+  /api/v2/cards/status                           has_traffic=True
+  /api/v2/loans/status                           has_traffic=True
+  /api/v1/accounts/balance                       has_traffic=False
+  /api/v1/loans/apply                            has_traffic=False
+  /api/v1/legacy/export                          has_traffic=False
+  /api/v1/reports/quarterly                      has_traffic=False
+  /api/v2/kyc/verify                             has_traffic=False
+  /api/v2/notifications/push                     has_traffic=False
+
+=== Classification Results ===
+  [active    ] /api/v2/accounts/balance                       Healthy traffic: 679 hits, last seen 0d ago
+  [active    ] /api/v2/accounts/transactions                  Healthy traffic: 510 hits, last seen 0d ago
+  [active    ] /api/v2/payments/transfer                      Healthy traffic: 211 hits, last seen 0d ago
+  [active    ] /api/v2/payments/verify                        Healthy traffic: 189 hits, last seen 0d ago
+  [active    ] /api/v2/cards/status                           Healthy traffic: 160 hits, last seen 0d ago
+  [active    ] /api/v2/loans/status                           Healthy traffic: 50 hits, last seen 0d ago
+  [orphaned  ] /api/v1/accounts/balance                       Documented in registry but zero traffic observed
+  [orphaned  ] /api/v1/loans/apply                            Documented in registry but zero traffic observed
+  [orphaned  ] /api/v1/legacy/export                          Documented in registry but zero traffic observed
+  [orphaned  ] /api/v1/reports/quarterly                      Documented in registry but zero traffic observed
+  [orphaned  ] /api/v2/kyc/verify                             Documented in registry but zero traffic observed
+  [orphaned  ] /api/v2/notifications/push                     Documented in registry but zero traffic observed
+  [shadow    ] /internal/metrics/raw                          Undocumented endpoint with 174 hits observed in traffic
+  [shadow    ] /internal/debug/dump                           Undocumented endpoint with 15 hits observed in traffic
+  [shadow    ] /api/v1/admin/users                            Undocumented endpoint with 12 hits observed in traffic
